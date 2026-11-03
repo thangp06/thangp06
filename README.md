@@ -111,10 +111,10 @@
 
 ### 🎤 Track 05 · Hackathons
 
-| Event | Host | When |
-|:--|:--|:--|
-| 🎟️ **HackGT13** | Georgia Tech | September 2026 |
-| 🎟️ **Hacklanta II** | Georgia State University | October 2026 |
+| Event | Host | When | Link |
+|:--|:--|:--|:--|
+| 🎟️ **HackGT13** | Georgia Tech | September 2026 | https://github.com/xretraces/quorum |
+| 🎟️ **Hacklanta II** | Georgia State University | October 2026 | https://github.com/dn79ggc/terminallychill |
 
 <img src="divider.svg" alt="" width="100%" />
 
