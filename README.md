@@ -10,9 +10,9 @@
 
 ### 🎧 Track 01 · About Me
 
-<br><p>
+<p>
   Software Engineering student at Georgia Gwinnett College (B.S. Information Technology, Software Development concentration, expected December 2027) who builds team-based web applications, Java programs, and relational database systems. Hands-on with React, TypeScript, Supabase, and Java, including Quorum, a real-time group planning app with voice input and AI-generated plans, plus a normalized MySQL database for a small business. Skilled in object-oriented programming, data structures and algorithms, SQL, debugging, and Agile, Rapid Application Development methodologies. Seeking a software developer role where I can contribute technical depth and a strong collaborative work ethic.
-</p><br>
+</p>
 
 <img src="divider.svg" alt="" width="100%" />
 
