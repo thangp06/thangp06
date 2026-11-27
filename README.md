@@ -115,6 +115,8 @@
 |:--|:--|:--|:--|
 | 🎟️ **HackGT13** | Georgia Tech | September 2026 | https://github.com/xretraces/quorum |
 | 🎟️ **Hacklanta II** | Georgia State University | October 2026 | https://github.com/dn79ggc/terminallychill |
+| 🎟️ **Emory Hacks** | Emory University | November 2026 | https://github.com/Harrison07072003/EmoryHacks2026-GGC |
+
 
 <img src="divider.svg" alt="" width="100%" />
 
